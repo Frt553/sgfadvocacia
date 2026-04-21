@@ -1,0 +1,35 @@
+# =====================================================
+# LEONARDO SCHAYER DIAS - ADVOGADO
+# Robots.txt
+# =====================================================
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.leonardoschayer.adv.br/sitemap.xml
+
+# Regras para todos os crawlers
+Disallow: /assets/js/
+Disallow: /*.php$
+Allow: /index.html
+Allow: /contato.php
+Allow: /termos.php
+Allow: /privacidade.php
+Allow: /areas/
+
+# Crawl-delay para evitar sobrecarga
+Crawl-delay: 10
+
+# User-agent específicos
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 5
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 5
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 5
